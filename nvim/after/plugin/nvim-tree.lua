@@ -16,7 +16,17 @@ require("nvim-tree").setup({
   renderer = {
     group_empty = true,
     icons = {
-        webdev_colors = false,
+      webdev_colors = true,
+      show = {
+        file = false,
+        folder = false,
+        folder_arrow = false,
+        git = false,
+        modified = false,
+        hidden = false,
+        diagnostics = false,
+        bookmarks = false,
+      },
     }
   },
   filters = {

@@ -1,3 +1,6 @@
+local home = os.getenv("HOME")
+
+
 vim.lsp.enable('pyright')
 vim.lsp.enable('ruff')
 
@@ -7,7 +10,7 @@ vim.lsp.config('gopls', {
 vim.lsp.enable('gopls')
 
 vim.lsp.config('rust_analyzer', {
-    cmd = { '/home/thanh/.cargo/bin/rust-analyzer' }
+    cmd = { home .. '/' .. '.cargo/bin/rust-analyzer' }
 })
 vim.lsp.enable('rust_analyzer')
 

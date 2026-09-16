@@ -49,3 +49,9 @@ export OPENCODE_CONFIG="${HOME}/.dotfiles/opencode/opencode.jsonc"
 
 alias lt='eza --tree'
 
+export OS=$(uname)
+
+if [[ $OS == "Darwin" ]]; then
+    source $HOME/.dotfiles/zsh/macos-scripts.sh
+else
+fi
