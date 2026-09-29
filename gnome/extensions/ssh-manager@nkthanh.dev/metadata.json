@@ -1,0 +1,9 @@
+{
+    "uuid": "ssh-manager@nkthanh.dev",
+    "name": "SSH Manager",
+    "description": "Manage SSH connections from ~/.ssh/config in the top bar, with active terminal sessions.",
+    "shell-version": ["45", "46", "47", "48", "49", "50"],
+    "settings-schema": "org.gnome.shell.extensions.ssh-manager",
+    "url": "https://nkthanh.dev",
+    "version": 4
+}

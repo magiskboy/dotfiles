@@ -1,0 +1,76 @@
+/* Keep arrow actor for submenu animation, but make it invisible and zero-size */
+.ssh-manager-host-item .popup-menu-arrow {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    icon-size: 0;
+}
+
+.ssh-manager-search-item {
+    padding: 4px 8px;
+}
+
+.ssh-manager-search-entry {
+    width: 240px;
+}
+
+.ssh-manager-host-subtitle {
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.ssh-manager-jump-icon {
+    opacity: 0.85;
+    margin-left: 4px;
+}
+
+.ssh-manager-connected-icon {
+    color: #3fb950;
+}
+
+.ssh-manager-session-count {
+    margin-left: 6px;
+    opacity: 0.85;
+}
+
+.ssh-manager-row-button {
+    padding: 4px;
+    border-radius: 99px;
+}
+
+.ssh-manager-starred {
+    color: #e3b341;
+}
+
+.ssh-manager-footer-item {
+    padding: 4px 0;
+}
+
+.ssh-manager-footer {
+    padding: 0;
+    spacing: 22px;
+}
+
+.ssh-manager-footer-button {
+    -st-icon-style: symbolic;
+    border-radius: 32px;
+    margin: 0;
+    min-height: 22px;
+    min-width: 22px;
+    padding: 10px;
+    font-size: 100%;
+    border: 1px solid transparent;
+}
+
+.ssh-manager-footer-button:hover,
+.ssh-manager-footer-button:focus {
+    border-color: #777;
+}
+
+.ssh-manager-footer-button > StIcon {
+    icon-size: 16px;
+}

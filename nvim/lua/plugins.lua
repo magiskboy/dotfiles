@@ -37,4 +37,6 @@ vim.pack.add({
     -- Other utilities
     'https://github.com/xiyaowong/transparent.nvim',
     'https://github.com/nvim-lua/plenary.nvim',
+
+    'https://github.com/hedyhli/outline.nvim'
 })

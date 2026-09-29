@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ssh-manager" path="/org/gnome/shell/extensions/ssh-manager/">
+    <key name="terminal-command" type="s">
+      <default>'ptyxis -s -T %title -- bash -c "ssh %host; exec bash"'</default>
+      <summary>Terminal command template</summary>
+      <description>Command used to open a new SSH session. Placeholders: %host, %title.</description>
+    </key>
+    <key name="terminal-preset" type="s">
+      <default>'ptyxis'</default>
+      <summary>Terminal preset id</summary>
+      <description>One of: ptyxis, gnome-terminal, kgx, custom.</description>
+    </key>
+    <key name="favorites" type="as">
+      <default>[]</default>
+      <summary>Pinned SSH host aliases</summary>
+    </key>
+    <key name="host-commands" type="a{ss}">
+      <default>{}</default>
+      <summary>Per-host command template overrides</summary>
+      <description>Map of host alias to command template (%host, %title).</description>
+    </key>
+  </schema>
+</schemalist>
