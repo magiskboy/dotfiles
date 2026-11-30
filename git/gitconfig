@@ -27,7 +27,8 @@
     pager = delta
 
 [delta]
-    syntax-theme = Monokai Extended
+    syntax-theme = gruvbox-dark
+    # syntax-theme = Solarized (light)
     side-by-side = true
     navigate = true
 

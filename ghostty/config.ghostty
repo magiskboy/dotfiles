@@ -4,3 +4,9 @@ shell-integration = zsh
 
 font-size = 14
 
+cursor-style = block
+
+font-family =
+
+cursor-style-blink = true
+
