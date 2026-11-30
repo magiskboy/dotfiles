@@ -11,7 +11,7 @@ vim.opt.termguicolors = true
 require("nvim-tree").setup({
   view = {
     side = "right",
-    width = 45,
+    width = 50,
   },
   renderer = {
     group_empty = true,

@@ -1,3 +1,6 @@
+colorscheme default
+syntax on
+
 set path+=**
 set wildmenu
 set number

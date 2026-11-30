@@ -4,6 +4,6 @@ onedark.setup({
 })
 local gruvbox = require('gruvbox')
 
-local selected = onedark
+local selected = gruvbox
 
 selected.load()

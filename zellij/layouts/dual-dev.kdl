@@ -1,0 +1,53 @@
+layout {
+    default_tab_template {
+        children
+        pane size=1 borderless=true {
+            plugin location="zellij:compact-bar"
+        }
+    }
+
+    tab name="bca" cwd="/home/thanh/Work/zen8/bca" split_direction="vertical" {
+        pane size="50%" stacked=true {
+            pane name="agent" command="/home/thanh/.local/bin/agent" {
+                close_on_exit false
+            }
+            pane name="nvim" command="nvim" {
+                close_on_exit false
+            }
+        }
+        pane size="50%" split_direction="horizontal" {
+            pane name="term-b"
+            pane name="term-c"
+        }
+    }
+
+    tab name="vtnet" cwd="/home/thanh/Work/zen8/vtnet/demo-cubesandbox" split_direction="vertical" {
+        pane size="50%" stacked=true {
+            pane name="agent" command="/home/thanh/.local/bin/agent" {
+                close_on_exit false
+            }
+            pane name="nvim" command="nvim" {
+                close_on_exit false
+            }
+        }
+        pane size="50%" split_direction="horizontal" {
+            pane name="term-b"
+            pane name="term-c"
+        }
+    }
+
+    tab name="trungson" cwd="/home/thanh/Work/zen8/trungson/backend" split_direction="vertical" {
+        pane size="50%" stacked=true {
+            pane name="agent" command="/home/thanh/.local/bin/agent" {
+                close_on_exit false
+            }
+            pane name="nvim" command="nvim" {
+                close_on_exit false
+            }
+        }
+        pane size="50%" split_direction="horizontal" {
+            pane name="term-b"
+            pane name="term-c"
+        }
+    }
+}

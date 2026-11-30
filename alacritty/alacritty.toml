@@ -56,5 +56,3 @@ bindings = [
     { key = "n", mods = "Command", action = "CreateNewTab" },
 ]
 
-
-

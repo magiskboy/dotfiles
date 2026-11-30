@@ -2,6 +2,11 @@ keybinds clear-defaults=true {
     normal {
         bind "Ctrl b" { SwitchToMode "tmux"; }
         bind "Ctrl g" { SwitchToMode "locked"; }
+        // Di chuyển focus (kể cả trong stacked panes vùng A)
+        bind "Alt h" "Alt Left" { MoveFocus "left"; }
+        bind "Alt l" "Alt Right" { MoveFocus "right"; }
+        bind "Alt j" "Alt Down" { MoveFocus "down"; }
+        bind "Alt k" "Alt Up" { MoveFocus "up"; }
     }
     locked {
         bind "Ctrl g" { SwitchToMode "normal"; }
@@ -82,6 +87,8 @@ plugins {
 
 default_layout "compact"
 pane_frames false
+// 0.45+: list title trên đỉnh stack tốn chỗ — false = kiểu in-place như 0.42
+stacked_pane_list false
 show_startup_tips false
 // copy_command "pbcopy"
 // copy_command: "wl-copy"

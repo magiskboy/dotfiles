@@ -1,0 +1,6 @@
+theme = dark:Gruvbox Material,light:Apple System Colors Light
+
+shell-integration = zsh
+
+font-size = 14
+
